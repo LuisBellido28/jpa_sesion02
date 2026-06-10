@@ -34,3 +34,4 @@ public class Producto {
     @JoinColumn(name = "idproveedor")
     private Proveedor proveedor;
 }
+/*prueba*/
